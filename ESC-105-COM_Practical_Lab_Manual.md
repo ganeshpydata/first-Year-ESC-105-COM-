@@ -1,7 +1,6 @@
 # ESC-105-COM — Practical Lab Manual
 ## Complete Solved Programs for All Official Lab Assignments &amp; Mini-Projects
 
-*Companion to the ESC-105-COM theory notes — Savitribai Phule Pune University, First Year Engineering (2024 Pattern)*
 
 ---
 
